@@ -1,0 +1,4 @@
+Metadata update 2026-10-08
+  - Added stimuli/stimuli.tsv and stimuli.json: video of each movie task (source, duration, fps, size, SHA-256 of the presentation file); no media added.
+  - README: section 'Stimuli' (how to obtain the videos, marker meanings, S 99 is not the film end, notes on aligning the authors' preprocessed EEG to these raw markers).
+  - dataset_description.json: GeneratedBy entry for this enrichment.
