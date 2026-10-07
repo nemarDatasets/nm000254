@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Naturalistic viewing: An open-access dataset using simultaneous EEG-fMRI",
-  "description": "This dataset contains simultaneously recorded EEG and fMRI data from 22 adults (ages 23-51) collected at the Nathan Kline Institute during naturalistic viewing. It includes 64-channel EEG, in-scanner eye tracking, respiratory physiological recordings, and demographic and sleep/caffeine behavioral measures. It is intended to support study of the relationship between electrical brain activity and hemodynamic fluctuations.",
-  "methods_description": "EEG was recorded with a customized Brain Products BrainCapMR (61 cortical channels, 2 EOG, 1 ECG) simultaneously with fMRI. Eye position and pupil dilation were recorded in the scanner with an EyeLink 1000, and respiration was recorded with a BIOPAC MP150 respiratory transducer belt. Participants completed surveys on sleep (Pittsburgh Sleep Study), previous night's sleep, and caffeine intake.",
+  "description": "This dataset contains simultaneously recorded EEG and fMRI data from 22 adults aged 23 to 51 years, collected at the Nathan Kline Institute while participants viewed naturalistic video stimuli. It also includes eye tracking, physiological (respiration) recordings, demographic information, and behavioral measures such as sleep quality and caffeine intake. The dataset is intended to support study of the relationship between electrical brain activity and hemodynamic fluctuations.",
+  "methods_description": "64-channel EEG was recorded with a customized Brain Products BrainCapMR (61 cortical channels, 2 EOG, 1 ECG) simultaneously with fMRI. Eye position and pupil dilation were recorded in the scanner with an EyeLink 1000 infrared eye tracker. Respiration was recorded with a BIOPAC MP150 and a respiratory transducer belt. Participants watched movie tasks (e.g., Despicable Me, Inscapes, The Present, monkey videos) and completed sleep and caffeine questionnaires.",
   "dataset_type": "raw",
   "authors": {
     "Qawi K Telesford": {},
@@ -42,6 +42,15 @@
     },
     {
       "term": "eye tracking"
+    },
+    {
+      "term": "physiological recording"
+    },
+    {
+      "term": "respiration"
+    },
+    {
+      "term": "movie watching"
     },
     {
       "term": "Electroencephalography",
@@ -102,5 +111,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "73b2e658bcf42b318b6c2443adf12f9e2a9d50433aef80f68e2e9714ec1f397f"
+  "source_hash": "029f3f3f9a8ac60d14706ee035b1f544a2ad14e0ef93989d0cca4c24374fe669"
 }
